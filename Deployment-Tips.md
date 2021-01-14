@@ -20,6 +20,8 @@ vhci(wdm or ude) can overwrite a USB serial in a device. A serial number to be o
 CMD> usbip.exe attach -r <server> -b <bus id> -s <USB serial string>
 ``` 
 
+Maximum length of serial number is currently 127.
+
 ## Scripting on Windows
 If you want to run usbip-win in background instead of an open shell window, you can use [SilentCMD](https://github.com/stbrenner/SilentCMD) by Stephan Brenner. It is a small utility (.exe) which calls a batch file and logs any output to a file.
 
