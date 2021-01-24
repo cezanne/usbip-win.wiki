@@ -1,6 +1,6 @@
 ## Handling abortive disconnection
 
-_This feature is not released yet. Only at [master branch](https://github.com/cezanne/usbip-win/commit/be88d56c4d740d453436777622defe0583098910)._
+_This feature is available from [v0.3.3](https://github.com/cezanne/usbip-win/releases/tag/v0.3.3-dev)._
 
 usbip.exe and usbipd.exe can clean up a usbip session when a peer goes away due to network failure or system error.
 Abortive disconnection is detected by utilizing TCP KEEPALIVE packet. If you want to set 3 seconds timeout, set a shell variable, KEEPALIVE_TIMEOUT as follows: 
@@ -12,7 +12,7 @@ CMD> usbip.exe or usbipd.exe ...
 
 ## USB Serial Overwriting
 
-_This feature is not released yet. Only at [dev branch](https://github.com/cezanne/usbip-win/tree/dev)._
+_This feature is available from [v0.3.3](https://github.com/cezanne/usbip-win/releases/tag/v0.3.3-dev)._
 
 vhci(wdm or ude) can overwrite a USB serial in a device. A serial number to be overwritten should be passed via `-s` option of `attach` command as follows:
 
