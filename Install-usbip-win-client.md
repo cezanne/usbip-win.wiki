@@ -28,9 +28,10 @@
 ### Using usbip.exe install command
 - Run PowerShell or CMD as an Administrator
 - `PS> usbip.exe install`
-  - Upper command will install an ude driver, a wdm driver or both depending on the available files
-- `PS> usbip.exe -u install` will install ude version only
-- `PS> usbip.exe -w install` will install wdm version only
+  - Upper command will install a ude driver or a wdm driver depending on the available files
+  - When both files are available, a ude version takes precedence.
+- `PS> usbip.exe install -u` will install a ude version only
+- `PS> usbip.exe install -w` will install a wdm version only
 - _This installation instruction is for v0.3.3._
 
 ### Manual Installation
